@@ -1,0 +1,13 @@
+<div class="result-card">
+  <div class="result-head">
+    <span class="result-label">Short link</span>
+    <button
+      type="button"
+      class="copy-btn"
+      data-url="{{.ShortURL}}"
+      onclick="navigator.clipboard.writeText(this.dataset.url).then(()=>{const t=this.textContent;this.textContent='Copied!';setTimeout(()=>{this.textContent=t},1200)})"
+    >Copy</button>
+  </div>
+  <a class="short-link" href="/{{.Code}}" target="_blank" rel="noopener">{{.ShortURL}}</a>
+  <div class="original">&rarr; {{.OriginalURL}}</div>
+</div>
